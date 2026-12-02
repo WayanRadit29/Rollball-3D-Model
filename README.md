@@ -19,6 +19,6 @@ Mini-game 3D untuk tugas Pemodelan 3D ITS. Kendalikan bola, kumpulkan 12 pickup 
 - [Gameplay](docs/screenshots/gameplay.png) memperlihatkan arena, bola, musuh, skor, dan timer.
 - [Hasil kemenangan](docs/screenshots/game-result.png) memperlihatkan skor 12/12 dan waktu yang berhenti saat ronde selesai.
 
-## Bantuan AI
+Desain gameplay dasar mengikuti Unity Learn. Modifikasi tugas ini adalah aturan countdown 60 detik yang terintegrasi dengan skor, kemenangan, dan kekalahan akibat musuh.
 
-ChatGPT/Codex membantu menulis kode, merakit scene Unity, menyiapkan validasi, dan menyusun dokumentasi. Desain gameplay dasar mengikuti Unity Learn. Modifikasi tugas ini adalah aturan countdown 60 detik yang terintegrasi dengan skor, kemenangan, dan kekalahan akibat musuh.
+Sekian dari saya dan terima kasih
